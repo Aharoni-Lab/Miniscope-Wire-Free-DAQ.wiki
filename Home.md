@@ -19,7 +19,6 @@ The wire-free DAQ is battery powered by an on-board, single-cell lithium-polymer
 <ul dir="auto">
 <li>SAME70 microcontroller (MCU)</li>
 <li>I2C protocol</li>
-<li>3.5 mm working distance</li>
 <li>Infrared (IR) control (KIT-14677, SparkFun)</li>
 <li>SD v2.0 interface</li>
 <li>Maximum of ~11 MBps write speed </li>
