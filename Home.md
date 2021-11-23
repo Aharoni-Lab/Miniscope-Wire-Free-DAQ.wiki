@@ -13,5 +13,5 @@ The goal of this Wiki, and the Miniscope project in general, is to help advance 
 The wire-free DAQ is battery powered by an on-board, single-cell lithium-polymer battery and records imaging data onto an on-board microSD card. The wire-free DAQ can be mounted directly onto the MiniLFOV’s housing or be worn as a backpack. Power, bi-directional configuration commands, and high bandwidth uni-directional imaging data are transmitted between the Miniscopes and wire-free DAQ via a short coaxial cable. Integrated with an IR remote control receiver, the system supports starting, stopping, and pausing recordings remotely with an IR remote control transmitter during experiments.
 
 <p align="center">
-  <img width="400" src="https://github.com/Aharoni-Lab/Miniscope-Wire-Free-DAQ/blob/master/img/Wire-Free-DAQ_MiniLFOV.png">
+  <img width="600" src="https://github.com/Aharoni-Lab/Miniscope-Wire-Free-DAQ/blob/master/img/Wire-Free-DAQ_MiniLFOV.png">
 </p>
