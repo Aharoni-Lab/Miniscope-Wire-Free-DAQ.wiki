@@ -25,3 +25,5 @@ The wire-free DAQ is battery powered by an on-board, single-cell lithium-polymer
 <li>Maximum of ~11 MBps write speed </li>
 <li>Weights 3.5 g</li>
 </ul>
+
+The Miniscope-Wire-Free-DAQ needs to be programmed with the Miniscope-Wire-Free-DAQ firmware which can be found [here](https://github.com/Aharoni-Lab/Miniscope-Wire-Free-DAQ/tree/master/MCU-firmware).
