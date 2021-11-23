@@ -17,17 +17,12 @@ The wire-free DAQ is battery powered by an on-board, single-cell lithium-polymer
 </p>
 
 <ul dir="auto">
-<li>3.6 X 2.7 mm field of view</li>
-<li>~3 µm resolution</li>
+<li>SAME70 microcontroller (MCU)</li>
+<li>I2C protocol</li>
 <li>3.5 mm working distance</li>
-<li>+/-150um electronic focal adjustment</li>
-<li>Modular optics</li>
+<li>Infrared (IR) control (KIT-14677, SparkFun)</li>
+<li>SD v2.0 interface</li>
 <li>Achromatic optics</li>
-<li>13.9 grams</li>
-<li>30 mm tall</li>
-<li>Absolute head orientation sensor</li>
-<li>Requires ~1/2th the excitation power of previous systems</li>
-<li>No more soldering!</li>
-<li>Still uses only a single coaxial cable (down to 0.3mm in diameter) for power, communication, and data.</li>
-<li>New DAQ software</li>
+<li>maximum of ~11 MBps write speed </li>
+<li>weights 3.5 g</li>
 </ul>
